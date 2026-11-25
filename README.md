@@ -1,7 +1,7 @@
 
 # Joint-ID: Transformer-Based Joint Image Enhancement and Depth Estimation for Underwater Environments
 
-**IEEE Sensors Journal 2023**
+**IEEE Sensors Journal 2024**
 
 This repository represents the official implementation of the paper titled "Transformer-Based Joint Image Enhancement and Depth Estimation for Underwater Environments".
 
